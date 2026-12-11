@@ -1,0 +1,3 @@
+-keep class com.example.morningbriefing.** { *; }
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-dontwarn org.jsoup.**

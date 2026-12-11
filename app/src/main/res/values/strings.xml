@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ranní Hlásič</string>
+    <string name="notification_listener_label">Ranní Hlásič – sledování balíků a slev</string>
+    <string name="channel_playback_name">Přehrávání ranního hlášení</string>
+    <string name="channel_playback_desc">Průběh hlasového přehrávání ranního souhrnu</string>
+    <string name="channel_alerts_name">Upozornění hlásiče</string>
+    <string name="channel_alerts_desc">Stav plánování budíku a důležitá upozornění</string>
+</resources>
